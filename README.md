@@ -36,6 +36,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**Analyzing Exploitation Risk of Recent Software Vulnerabilities Using CVSS, EPSS, and CISA KEV Data**](https://github.com/anejdetbegdes-gif/Analyzing-Exploitation-Risk-of-Recent-Software-Vulnerabilities-Using-CVSS-EPSS-and-CISA-KEV-Data) | Data mining project on 108,846 CVEs from one year of NVD data, joined with FIRST EPSS and the CISA KEV catalog. CVSS alone reached a ROC-AUC of 0.776 for finding KEV-listed CVEs; adding EPSS and attack characteristics raised it to 0.952 with about 15 times fewer false alarms. | Python, pandas, scikit-learn |
 | [**VR Cybersecurity Museum**](https://github.com/anejdetbegdes-gif/CSC592-VR-Museum_Ahmet-Nejdet-Begdes) | Walkable VR museum on the history of cybersecurity: 10 exhibits from Enigma and the Morris Worm to Stuxnet, WannaCry and Zero Trust. | Unity, C#, Meta XR |
 | [**Portfolio Creator**](https://github.com/anejdetbegdes-gif/portfolio-creator) · [Live](https://anejdetbegdes-gif.github.io/portfolio-creator/) | No-code portfolio builder for students: 3 themes, photo cropping, auto-save, one-click HTML export. No backend, no tracking. | HTML, CSS, JS |
 | **Network Design & Traffic Analysis** | Built network topologies in Packet Tracer and analyzed traffic with Wireshark. | Cisco PT, Wireshark |
@@ -44,6 +45,6 @@
 ### GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=anejdetbegdes-gif&show_icons=true&hide_border=true&theme=transparent" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anejdetbegdes-gif&layout=compact&hide_border=true&theme=transparent" />
+  <img height="160" src="profile/stats.svg" alt="GitHub stats" />
+  <img height="160" src="profile/top-langs.svg" alt="Top languages" />
 </p>
