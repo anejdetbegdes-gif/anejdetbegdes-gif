@@ -45,6 +45,5 @@
 ### GitHub stats
 
 <p>
-  <img height="160" src="profile/stats.svg" alt="GitHub stats" />
   <img height="160" src="profile/top-langs.svg" alt="Top languages" />
 </p>
