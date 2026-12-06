@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmetnejdetbegdes2003"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://anejdetbegdes-gif.github.io/portfolio-creator/example.html#dark"><img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
+  <a href="https://anejdetbegdes-gif.github.io/portfolio-creator/Ahmet_Nejdet_Begdes_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F3864?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
   <a href="mailto:a.nejdetbegdes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -25,7 +26,7 @@
 ### Tech & tools
 
 **Security:** Wireshark · Cisco Packet Tracer · FTK Imager · HxD
-**Dev:** C# · Unity (Meta XR) · HTML · CSS · JavaScript
+**Dev:** Python · C# · Unity (Meta XR) · HTML · CSS · JavaScript
 **Data & business:** Power BI · Excel · SAP
 
 <p>
@@ -37,7 +38,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**Analyzing Exploitation Risk of Recent Software Vulnerabilities Using CVSS, EPSS, and CISA KEV Data**](https://github.com/anejdetbegdes-gif/Analyzing-Exploitation-Risk-of-Recent-Software-Vulnerabilities-Using-CVSS-EPSS-and-CISA-KEV-Data) | Data mining project on 108,846 CVEs from one year of NVD data, joined with FIRST EPSS and the CISA KEV catalog. CVSS alone reached a ROC-AUC of 0.776 for finding KEV-listed CVEs; adding EPSS and attack characteristics raised it to 0.952 with about 15 times fewer false alarms. | Python, pandas, scikit-learn |
-| [**VR Cybersecurity Museum**](https://github.com/anejdetbegdes-gif/CSC592-VR-Museum_Ahmet-Nejdet-Begdes) | Walkable VR museum on the history of cybersecurity: 10 exhibits from Enigma and the Morris Worm to Stuxnet, WannaCry and Zero Trust. | Unity, C#, Meta XR |
+| [**Roll, Spin, Problem, Play**](https://github.com/anejdetbegdes-gif/Roll-Spin-Problem-Play-VR) | Adaptive VR math board game with 5 difficulty levels and a simulated AI helper that is wrong on purpose, so players learn to check AI answers. Demoed at the UNCW Computing Showcase. | Unity 6, C#, OpenXR, Meta Quest |
 | [**Portfolio Creator**](https://github.com/anejdetbegdes-gif/portfolio-creator) · [Live](https://anejdetbegdes-gif.github.io/portfolio-creator/) | No-code portfolio builder for students: 3 themes, photo cropping, auto-save, one-click HTML export. No backend, no tracking. | HTML, CSS, JS |
 | **Network Design & Traffic Analysis** | Built network topologies in Packet Tracer and analyzed traffic with Wireshark. | Cisco PT, Wireshark |
 | **Disk & File Forensics** | Examined disk images and file artifacts as digital evidence. | FTK Imager, HxD |
